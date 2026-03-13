@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bbc>
+    <prerequisiteapps>
+        <app
+            packagename="com.raonsecure.touchen.onepass"
+            publickey="BE:2D:70:AE:C8:10:74:67:9C:82:9B:40:F3:72:30:47:6F:72:20:DD:38:83:94:2A:18:DD:2E:8A:54:12:EB:D1"/>
+    </prerequisiteapps>
+</bbc>

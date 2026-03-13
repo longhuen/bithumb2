@@ -1,0 +1,27 @@
+<svg width="14" height="28" viewBox="0 0 14 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2658_22508)">
+<path d="M0 0H14V28H0V0Z" fill="#17171C"/>
+<path d="M0 0H4V4H0V0Z" fill="#313136"/>
+<path d="M0 8H4V12H0V8Z" fill="#313136"/>
+<path d="M0 16H4V20H0V16Z" fill="#313136"/>
+<path d="M0 24H4V28H0V24Z" fill="#313136"/>
+<path d="M4 4H8V8H4V4Z" fill="#313136"/>
+<path d="M4 12H8V16H4V12Z" fill="#313136"/>
+<path d="M4 20H8V24H4V20Z" fill="#313136"/>
+<path d="M4 28H8V32H4V28Z" fill="#313136"/>
+<path d="M8 0H12V4H8V0Z" fill="#313136"/>
+<path d="M8 8H12V12H8V8Z" fill="#313136"/>
+<path d="M8 16H12V20H8V16Z" fill="#313136"/>
+<path d="M8 24H12V28H8V24Z" fill="#313136"/>
+<path d="M12 4H16V8H12V4Z" fill="#313136"/>
+<path d="M12 12H16V16H12V12Z" fill="#313136"/>
+<path d="M12 20H16V24H12V20Z" fill="#313136"/>
+<path d="M12 28H16V32H12V28Z" fill="#313136"/>
+<path opacity="0.05" d="M0 0H14V28H0V0Z" fill="#FFCC80"/>
+</g>
+<defs>
+<clipPath id="clip0_2658_22508">
+<rect width="14" height="28" fill="white"/>
+</clipPath>
+</defs>
+</svg>

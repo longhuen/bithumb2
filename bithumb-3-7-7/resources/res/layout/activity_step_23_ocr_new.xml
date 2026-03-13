@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/activity_step_23_ocr_new_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:id="@+id/fL_ocr_guide"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <FrameLayout
+        android:layout_gravity="top|center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <TextView
+            android:textSize="17dp"
+            android:textColor="@color/gray_onSolid_01"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="신분증 촬영"
+            android:fontFamily="@font/shsn_medium"/>
+        <ImageView
+            android:layout_gravity="center"
+            android:id="@+id/iv_ocr_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="8dp"
+            android:src="@drawable/icon_24_close_black"/>
+    </FrameLayout>
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <TextView
+            android:textSize="16dp"
+            android:textColor="#ffffff"
+            android:id="@+id/tv_ocr_status"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="어두운 배경 위에 신분증을 두고\10가이드 박스에 맞춰주세요."
+            android:lineSpacingExtra="4dp"
+            android:fontFamily="@font/shsn_medium"
+            android:textAlignment="center"/>
+    </FrameLayout>
+    <FrameLayout
+        android:id="@+id/fl_flash_effect"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

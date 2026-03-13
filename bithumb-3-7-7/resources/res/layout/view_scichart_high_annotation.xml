@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:tag="layout/view_scichart_high_annotation_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/iv_arrow_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_scichart_annotation_arrow_down"
+        android:layout_marginEnd="2dp"/>
+    <TextView
+        android:textSize="@dimen/scichart_tick_text_size"
+        android:textColor="@color/bt_chart_up_color"
+        android:id="@+id/tv_value"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/scichart_tick_text_height"
+        android:text="@string/chart_annotation_high_value"
+        android:fontFamily="@font/shsn_regular"/>
+    <ImageView
+        android:id="@+id/iv_arrow_right"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_scichart_annotation_arrow_down"
+        android:layout_marginStart="2dp"/>
+</LinearLayout>

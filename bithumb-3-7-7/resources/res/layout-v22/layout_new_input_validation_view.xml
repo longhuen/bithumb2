@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="top|center_horizontal"
+    android:orientation="horizontal"
+    android:id="@+id/ll_validity_layout"
+    android:tag="layout/layout_new_input_validation_view_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/iv_left_validity"
+        android:visibility="gone"
+        android:layout_marginTop="1dp"
+        android:layout_marginRight="2dp"
+        android:layout_alignTop="@+id/tv_validation"
+        app:srcCompat="@drawable/icon_tooltip_g8_16"
+        style="@style/ImageViewMultiOptionValidationIconInputStyle"/>
+    <TextView
+        android:id="@+id/tv_validation"
+        android:paddingTop="1dp"
+        android:paddingBottom="1dp"
+        android:text="보조메시지"
+        android:paddingVertical="1dp"
+        style="@style/TextViewMultiOptionValidationInputStyle"/>
+    <ImageView
+        android:id="@+id/iv_right_validity"
+        android:visibility="gone"
+        android:layout_marginLeft="2dp"
+        android:layout_marginTop="1dp"
+        app:srcCompat="@drawable/icon_tooltip_g8_16"
+        style="@style/ImageViewMultiOptionValidationIconInputStyle"/>
+</LinearLayout>

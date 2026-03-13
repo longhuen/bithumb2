@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/ll_balloon"
+    android:tag="layout/view_twap_balloon_message_0"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="11dp"
+        android:textColor="@color/keycolor_onSolid"
+        android:gravity="center"
+        android:background="@drawable/bg_tooltip_twap"
+        android:paddingLeft="5dp"
+        android:paddingTop="1.5dp"
+        android:paddingRight="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="66dp"
+        android:minHeight="21dp"
+        android:text="@string/exchange_twap_balloon_message"
+        android:maxLines="1"
+        android:includeFontPadding="false"
+        android:fontFamily="@font/shsn_medium"/>
+    <ImageView
+        android:layout_gravity="center_horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@null"
+        app:srcCompat="@drawable/ic_tooltip_twap_arrow"/>
+</LinearLayout>

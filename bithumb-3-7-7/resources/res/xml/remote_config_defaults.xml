@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<defaultsMap>
+    <entry>
+        <key>kakao_pixel_event
+        </key>
+        <value>{&quot;coinList&quot;:[&quot;BTC&quot;,&quot;ETH&quot;,&quot;ADA&quot;,&quot;XRP&quot;,&quot;BCH&quot;,&quot;LTC&quot;,&quot;LINK&quot;,&quot;XLM&quot;,&quot;TRX&quot;,&quot;EOS&quot;,&quot;BSV&quot;, &quot;DOGE&quot;, &quot;KLAY&quot;]}
+        </value>
+    </entry>
+    <entry>
+        <key>firebase_performance_send_enabled
+        </key>
+        <value>{&quot;prod&quot;: false, &quot;qa&quot;: false}
+        </value>
+    </entry>
+</defaultsMap>

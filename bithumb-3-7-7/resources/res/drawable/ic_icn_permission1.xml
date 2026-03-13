@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="28dp"
+    android:width="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M16,5C17.6778,5.4512 19.2076,6.3354 20.4361,7.5639C21.6646,8.7924 22.5488,10.3222 23,12"
+        android:strokeColor="#1c2028"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M15,9C15.9587,9.2578 16.8329,9.7631 17.5349,10.4651C18.2369,11.1671 18.7422,12.0413 19,13"
+        android:strokeColor="#1c2028"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M9.4283,14.0676C10.2867,15.8226 11.7092,17.2386 13.4681,18.089C13.5967,18.15 13.7391,18.1764 13.8811,18.1657C14.0231,18.155 14.1598,18.1074 14.2779,18.0278L16.8676,16.3009C16.9822,16.2245 17.114,16.1779 17.251,16.1653C17.3881,16.1527 17.5262,16.1745 17.6527,16.2287L22.4977,18.3051C22.6623,18.3751 22.7997,18.4966 22.8892,18.6514C22.9787,18.8062 23.0155,18.9859 22.994,19.1634C22.8409,20.3617 22.2562,21.463 21.3495,22.2613C20.4428,23.0595 19.2762,23.4999 18.0682,23.5C14.3371,23.5 10.7588,22.0178 8.1205,19.3795C5.4822,16.7412 4,13.1629 4,9.4318C4.0001,8.2238 4.4405,7.0572 5.2387,6.1505C6.037,5.2438 7.1383,4.6591 8.3366,4.506C8.5141,4.4845 8.6938,4.5213 8.8486,4.6108C9.0034,4.7003 9.1249,4.8377 9.1948,5.0023L11.2731,9.8515C11.3268,9.9769 11.3487,10.1137 11.3368,10.2496C11.3249,10.3856 11.2796,10.5165 11.2049,10.6306L9.484,13.2601C9.4056,13.3784 9.3593,13.515 9.3496,13.6565C9.3398,13.7981 9.3669,13.9397 9.4283,14.0676V14.0676Z"
+        android:strokeColor="#1c2028"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+</vector>

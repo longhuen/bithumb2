@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:textSize="13dp"
+    android:textColor="@color/gray_13"
+    android:textColorHint="@color/gray_13"
+    android:gravity="center_vertical"
+    android:tag="layout/spinner_exchange_price_ratio_dropdown_0"
+    android:layout_width="103dp"
+    android:layout_height="36dp"
+    android:hint="@string/quantity_ratio"
+    android:fontFamily="@font/shsn_regular"
+    android:paddingStart="7dp"
+    android:paddingEnd="7dp"/>

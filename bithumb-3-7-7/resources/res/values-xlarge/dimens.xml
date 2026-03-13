@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_dialog_fixed_width_major">50%</dimen>
+    <dimen name="abc_dialog_fixed_width_minor">70%</dimen>
+    <dimen name="abc_dialog_min_width_major">45%</dimen>
+    <dimen name="abc_dialog_min_width_minor">72%</dimen>
+    <dimen name="cancel_margin_left">8dp</dimen>
+    <dimen name="clearall_margin_right">16dp</dimen>
+    <dimen name="dialog_number_default">150px</dimen>
+    <dimen name="dialog_qwerty_default">350px</dimen>
+    <dimen name="done_margin_left">8dp</dimen>
+    <dimen name="done_margin_top">42dp</dimen>
+    <dimen name="edit_height">180dp</dimen>
+    <dimen name="edit_margin_left">60dp</dimen>
+    <dimen name="edit_margin_right">60dp</dimen>
+    <dimen name="edit_margin_top">80dp</dimen>
+    <dimen name="entry_font_size">28sp</dimen>
+    <dimen name="entry_height">78dp</dimen>
+    <dimen name="keyscroll_margin_right">88dp</dimen>
+    <dimen name="label_font_size">35sp</dimen>
+    <dimen name="label_height">70dp</dimen>
+    <dimen name="label_margin_left">66dp</dimen>
+    <dimen name="label_margin_top">16dp</dimen>
+    <dimen name="popover_number_default">150px</dimen>
+</resources>

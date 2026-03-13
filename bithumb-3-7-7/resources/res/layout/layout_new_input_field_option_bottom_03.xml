@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:tag="layout/layout_new_input_field_option_bottom_03_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:id="@+id/tv_label1"
+        android:text="레이블"
+        style="@style/TextViewLabelInputStyle"/>
+    <include
+        android:id="@+id/layout_new_input_01"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        layout="@layout/layout_new_input_box_view"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:tag="binding_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <include
+            android:id="@+id/layout_valdation_01"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            layout="@layout/layout_new_input_validation_view"/>
+        <include
+            android:id="@+id/layout_valdation_02"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            layout="@layout/layout_new_input_validation_view"/>
+        <include
+            android:id="@+id/layout_valdation_03"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            layout="@layout/layout_new_input_validation_view"/>
+    </LinearLayout>
+</LinearLayout>

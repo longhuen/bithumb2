@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_selected="true"
+        android:drawable="@drawable/ic_checkbox_checked_gray_reverse"/>
+    <item
+        android:state_checked="true"
+        android:drawable="@drawable/ic_checkbox_checked_gray_reverse"/>
+    <item
+        android:state_checked="false"
+        android:drawable="@drawable/ic_checkbox_unchecked_gray_08"/>
+    <item
+        android:state_enabled="false"
+        android:drawable="@drawable/ic_checkbox_unchecked_gray_08"/>
+    <item
+        android:state_enabled="true"
+        android:drawable="@drawable/ic_checkbox_unchecked_gray_08"/>
+</selector>

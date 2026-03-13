@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" style="@style/ContainerDayOfWeek">
+    <View
+        android:id="@+id/viewStrip"
+        style="@style/StripRange"/>
+    <com.btckorea.bithumb.native_.presentation.custom.calendar.views.CustomTextView
+        android:id="@+id/dayOfMonthText"
+        android:text="0"
+        android:fontFamily="@font/shsn_regular"
+        style="@style/DayOfMonthStyle"/>
+</merge>

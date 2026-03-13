@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/ll_no_data"
+    android:tag="layout/item_wallet_history_no_data_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="15dp"
+        android:textColor="@color/gray_05"
+        android:id="@+id/tv_wallet_history_no_data"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="4dp"
+        android:fontFamily="@font/shsn_regular"
+        android:textAlignment="center"/>
+    <Button
+        android:textSize="14dp"
+        android:textColor="@color/btn_secondary_onSolid"
+        android:id="@+id/btn_manual_date"
+        android:tag="binding_1"
+        android:background="@drawable/selector_dialog_button_bg_secondary"
+        android:paddingLeft="14.5dp"
+        android:paddingTop="9.5dp"
+        android:paddingRight="14.5dp"
+        android:paddingBottom="9.5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/wallet_history_manual"
+        android:fontFamily="@font/shsn_medium"
+        android:paddingHorizontal="14.5dp"
+        android:paddingVertical="9.5dp"
+        style="@style/CommonButtonSecondaryStyle"/>
+</LinearLayout>

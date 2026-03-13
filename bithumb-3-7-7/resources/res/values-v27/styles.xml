@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppLockKeypadTheme" parent="@style/AppTheme">
+        <item name="android:colorControlHighlight">@color/etc_2_ripple</item>
+        <item name="android:statusBarColor">@color/etc_1</item>
+        <item name="android:navigationBarColor">@color/etc_1</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="AppTheme" parent="@style/AppThemeBase">
+        <item name="android:statusBarColor">@color/WHITE</item>
+        <item name="android:navigationBarColor">@color/WHITE</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="AppThemeNative" parent="@style/AppThemeBase">
+        <item name="android:statusBarColor">@color/gray_1</item>
+        <item name="android:navigationBarColor">@color/surface_01</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="AppThemeNativeNewStyle" parent="@style/AppThemeBase">
+        <item name="android:statusBarColor">@color/gray_1</item>
+        <item name="android:navigationBarColor">@color/gray_1</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="BottomKeypadDialogStyle" parent="@style/BottomKeypadDialogStyleBase">
+        <item name="android:navigationBarColor">@color/gray_1_2</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="FullMarketOrderDialog" parent="@style/FullMarketOrderDialogBase">
+        <item name="android:navigationBarColor">@color/gray_1_2</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="NightThemeBase" parent="@style/AppThemeBase">
+        <item name="android:statusBarColor">@color/gray_1</item>
+        <item name="android:navigationBarColor">@color/gray_1</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="SmartViewFullScreenDialog" parent="@style/NewStyleFullScreenDialog">
+        <item name="android:navigationBarColor">@color/surface_01</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.BosBottomSheetDialog" parent="@style/Theme.FloatBottomDialogBase">
+        <item name="android:navigationBarColor">@color/surface_01</item>
+    </style>
+    <style name="Theme.ChartFloatBottomDialog" parent="@style/Theme.ChartFloatBottomDialogBase">
+        <item name="android:navigationBarColor">@color/surface_01</item>
+    </style>
+    <style name="Theme.FloatBottomDialog" parent="@style/Theme.FloatBottomDialogBase">
+        <item name="android:navigationBarColor">@color/surface_01</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.FloatBottomNewStyleDialog" parent="@style/Theme.FloatBottomDialogNewStyleBase">
+        <item name="android:navigationBarColor">@color/surface_01</item>
+    </style>
+    <style name="Theme.KeypadFloatBottomDialog" parent="@style/Theme.KeypadFloatBottomDialogBase">
+        <item name="android:navigationBarColor">@color/gray_1_2</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

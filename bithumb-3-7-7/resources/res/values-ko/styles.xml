@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="DefaultButton" parent="@android:style/Widget">
+        <item name="android:background">@drawable/defaultbutton</item>
+    </style>
+</resources>

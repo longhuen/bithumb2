@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/scichart_surface_01"
+        android:pathData="M12,12m-11.3,0a11.3,11.3 0,1 1,22.6 0a11.3,11.3 0,1 1,-22.6 0"
+        android:strokeColor="@color/scichart_gray_08"
+        android:strokeWidth="1.4"/>
+    <path
+        android:fillColor="@color/scichart_gray_08"
+        android:pathData="M18.365,7.56C18.204,7.399 17.986,7.309 17.758,7.309C17.531,7.309 17.313,7.399 17.152,7.56L9.866,14.846L6.858,11.803C6.52,11.495 6,11.507 5.676,11.83C5.352,12.152 5.339,12.672 5.645,13.011L9.283,16.65C9.618,16.982 10.158,16.982 10.492,16.65L18.365,8.769C18.697,8.434 18.697,7.894 18.365,7.56Z"/>
+</vector>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/dialog_ars_confirm_0"
+    android:layout_width="304dp"
+    android:layout_height="200dp"
+    app:cardBackgroundColor="@color/surface_01"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="0dp">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="304dp"
+        android:layout_height="200dp">
+        <TextView
+            android:textSize="16dp"
+            android:textColor="@color/gray_01"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/wallet_withdraw_ars_comfirm_title"
+            android:fontFamily="@font/shsn_medium"/>
+        <TextView
+            android:textSize="13dp"
+            android:textColor="@color/gray_04"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/wallet_withdraw_ars_comfirm_message"
+            android:fontFamily="@font/shsn_regular"/>
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/animation_view"
+            android:layout_width="46dp"
+            android:layout_height="10dp"
+            android:layout_marginTop="20dp"
+            android:adjustViewBounds="true"
+            app:lottie_autoPlay="true"
+            app:lottie_fileName="loading_dot.json"
+            app:lottie_loop="true"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

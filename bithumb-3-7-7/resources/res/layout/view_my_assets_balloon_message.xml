@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:tag="layout/view_my_assets_balloon_message_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:layout_gravity="end"
+        android:background="@drawable/ic_img_message_top_edge_01"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="19dp"/>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_balloon_message"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="12dp"
+        android:paddingEnd="6dp">
+        <TextView
+            android:textSize="12dp"
+            android:textColor="@color/gray_1_7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="홈화면에 보유자산 노출 여부를\10설정하실 수 있습니다."
+            android:lineSpacingExtra="4dp"
+            android:fontFamily="@font/shsn_regular"
+            android:layout_marginEnd="2dp"/>
+        <FrameLayout
+            android:padding="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <ImageButton
+                android:id="@+id/ib_close_balloon"
+                android:tag="binding_1"
+                android:background="@drawable/ic_g_popup_icon_close"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:backgroundTint="@color/gray_1_7"/>
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

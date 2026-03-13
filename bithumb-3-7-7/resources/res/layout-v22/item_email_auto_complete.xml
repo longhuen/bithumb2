@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cl_body"
+    android:tag="layout/item_email_auto_complete_0"
+    android:paddingLeft="16dp"
+    android:paddingTop="10dp"
+    android:paddingRight="16dp"
+    android:paddingBottom="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="10dp">
+    <HorizontalScrollView
+        android:id="@+id/sc_body"
+        android:scrollbars="none"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <TextView
+            android:textSize="16dp"
+            android:textColor="@color/gray_01"
+            android:gravity="center_vertical"
+            android:id="@+id/tv_email"
+            android:tag="binding_1"
+            android:layout_width="wrap_content"
+            android:layout_height="24dp"
+            android:maxLines="1"
+            android:fontFamily="@font/shsn_regular"/>
+    </HorizontalScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

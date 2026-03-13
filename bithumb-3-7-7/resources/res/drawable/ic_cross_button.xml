@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="20dp"
+    android:width="20dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    <path
+        android:fillColor="@color/bg_cross_button"
+        android:pathData="M4,0.5L16,0.5A3.5,3.5 0,0 1,19.5 4L19.5,16A3.5,3.5 0,0 1,16 19.5L4,19.5A3.5,3.5 0,0 1,0.5 16L0.5,4A3.5,3.5 0,0 1,4 0.5z"/>
+    <group>
+        <clip-path android:pathData="M17,17l-14,-0l-0,-14l14,-0z"/>
+        <path
+            android:fillColor="@color/gray_12_1"
+            android:pathData="M10.6,6.5C10.6,6.169 10.331,5.9 10,5.9C9.669,5.9 9.4,6.169 9.4,6.5H10.6ZM9.4,13.5C9.4,13.831 9.669,14.1 10,14.1C10.331,14.1 10.6,13.831 10.6,13.5H9.4ZM9.4,6.5V13.5H10.6V6.5H9.4Z"/>
+        <path
+            android:fillColor="@color/gray_12_1"
+            android:pathData="M6.5,9.4C6.169,9.4 5.9,9.669 5.9,10C5.9,10.331 6.169,10.6 6.5,10.6L6.5,9.4ZM13.5,10.6C13.831,10.6 14.1,10.331 14.1,10C14.1,9.669 13.831,9.4 13.5,9.4L13.5,10.6ZM6.5,10.6L13.5,10.6L13.5,9.4L6.5,9.4L6.5,10.6Z"/>
+    </group>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M4,0.5L16,0.5A3.5,3.5 0,0 1,19.5 4L19.5,16A3.5,3.5 0,0 1,16 19.5L4,19.5A3.5,3.5 0,0 1,0.5 16L0.5,4A3.5,3.5 0,0 1,4 0.5z"
+        android:strokeColor="@color/gray_7_0"
+        android:strokeWidth="1"/>
+</vector>

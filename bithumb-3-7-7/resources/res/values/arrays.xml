@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="alarm_limits_type">
+        <item>Limit</item>
+        <item>Net Change</item>
+    </array>
+    <array name="alarm_limits_type_time_01">
+        <item>Every 1 minute</item>
+        <item>Every 10 minutes</item>
+        <item>Every 1 hour</item>
+        <item>1st time only</item>
+    </array>
+    <array name="alarm_limits_type_time_02">
+        <item>1 hour later</item>
+        <item>4 hours later</item>
+        <item>12 hours later</item>
+        <item>24 hours later</item>
+    </array>
+    <array name="aml_code_800_forecase_transaction_coin_list">
+        <item>5천만원 미만</item>
+        <item>5천만원 ~ 1억원</item>
+        <item>1억원 ~ 10억원</item>
+        <item>10억원 ~ 50억원</item>
+        <item>50억원 ~ 100억원</item>
+        <item>100억원 이상</item>
+    </array>
+    <array name="aml_code_800_forecase_transaction_count_list">
+        <item>50회 미만</item>
+        <item>50회 ~ 100회</item>
+        <item>100회 ~ 300회</item>
+        <item>300회 ~ 500회</item>
+        <item>500회 이상</item>
+    </array>
+    <array name="aml_code_800_forecase_transaction_withdraw_list">
+        <item>5천만원 미만</item>
+        <item>5천만원 ~ 1억원</item>
+        <item>1억원 ~ 10억원</item>
+        <item>10억원 ~ 50억원</item>
+        <item>50억원 ~ 100억원</item>
+        <item>100억원 이상</item>
+    </array>
+    <array name="aml_code_assets_list">
+        <item>1억 미만</item>
+        <item>1억 ~ 5억</item>
+        <item>5억 ~ 30억</item>
+        <item>30억 ~ 100억</item>
+        <item>100억 이상</item>
+    </array>
+    <array name="aml_code_salary_list">
+        <item>100만원 미만</item>
+        <item>100만원 ~ 200만원</item>
+        <item>200만원 ~ 500만원</item>
+        <item>500만원 ~ 1천만원</item>
+        <item>1천만원 이상</item>
+    </array>
+    <array name="aml_code_sales_list">
+        <item>1억 미만</item>
+        <item>1억 ~ 10억</item>
+        <item>10억 ~ 100억</item>
+        <item>100억 ~ 300억</item>
+        <item>300억 ~ 1천억</item>
+        <item>1천억 이상</item>
+    </array>
+    <array name="aml_code_source_list">
+        <item>근로소득</item>
+        <item>연금소득</item>
+        <item>대출금</item>
+        <item>용돈/생활비</item>
+        <item>상속/증여</item>
+        <item>일시재산양도로 인한 소득</item>
+        <item>사업소득</item>
+        <item>부동산임대소득</item>
+        <item>부동산양도소득</item>
+        <item>금융소득(이자/배당)</item>
+        <item>가상자산, 유가증권 등 투자자산처분</item>
+        <item>기부</item>
+    </array>
+    <array name="androidcolors">
+        <item>@color/blue</item>
+        <item>@color/purple</item>
+        <item>@color/green</item>
+        <item>@color/orange</item>
+        <item>@color/red</item>
+        <item>@color/darkblue</item>
+        <item>@color/darkpurple</item>
+        <item>@color/darkgreen</item>
+        <item>@color/darkorange</item>
+        <item>@color/darkred</item>
+        <item>@color/testcolor</item>
+    </array>
+    <array name="assets_tab_item_list_new">
+        <item>나의자산</item>
+        <item>거래내역</item>
+        <item>주문내역</item>
+        <item>미체결</item>
+        <item>TWAP 주문</item>
+        <item>오토트레이딩</item>
+        <item>자동 차익거래</item>
+    </array>
+    <array name="assume_strong_biometrics_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </array>
+    <array name="crypto_fingerprint_fallback_prefixes">
+    </array>
+    <array name="crypto_fingerprint_fallback_vendors">
+        <item>samsung</item>
+    </array>
+    <array name="currency_array">
+        <item>KRW</item>
+        <item>USD</item>
+        <item>JPY</item>
+        <item>CNY</item>
+    </array>
+    <array name="current_perice_percent_array">
+        <item>300</item>
+        <item>280</item>
+        <item>260</item>
+        <item>240</item>
+        <item>220</item>
+        <item>200</item>
+        <item>190</item>
+        <item>180</item>
+        <item>170</item>
+        <item>160</item>
+        <item>150</item>
+        <item>140</item>
+        <item>130</item>
+        <item>120</item>
+        <item>110</item>
+        <item>100</item>
+        <item>95</item>
+        <item>90</item>
+        <item>85</item>
+        <item>80</item>
+        <item>75</item>
+        <item>70</item>
+        <item>65</item>
+        <item>60</item>
+        <item>55</item>
+        <item>50</item>
+        <item>45</item>
+        <item>40</item>
+        <item>35</item>
+        <item>30</item>
+        <item>25</item>
+        <item>20</item>
+        <item>15</item>
+        <item>10</item>
+        <item>5</item>
+        <item>0</item>
+        <item>-5</item>
+        <item>-10</item>
+        <item>-15</item>
+        <item>-20</item>
+        <item>-25</item>
+        <item>-30</item>
+        <item>-35</item>
+        <item>-40</item>
+        <item>-45</item>
+        <item>-50</item>
+        <item>-55</item>
+        <item>-60</item>
+        <item>-65</item>
+        <item>-70</item>
+        <item>-75</item>
+        <item>-80</item>
+        <item>-85</item>
+        <item>-90</item>
+    </array>
+    <array name="danger_apps">
+        <item>com.tegrak.lagfix</item>
+        <item>eu.chainfire.supersu</item>
+        <item>com.noshufou.android.su</item>
+        <item>com.jrummy.root.browserfree</item>
+        <item>com.jrummy.busybox.installer</item>
+        <item>me.blog.markan.UnRooting</item>
+        <item>com.formyhm.hideroot</item>
+    </array>
+    <array name="day">
+        <item>01</item>
+        <item>02</item>
+        <item>03</item>
+        <item>04</item>
+        <item>05</item>
+        <item>06</item>
+        <item>07</item>
+        <item>08</item>
+        <item>09</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+        <item>25</item>
+        <item>26</item>
+        <item>27</item>
+        <item>28</item>
+        <item>29</item>
+        <item>30</item>
+        <item>31</item>
+    </array>
+    <array name="delay_showing_prompt_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </array>
+    <array name="hide_fingerprint_instantly_prefixes">
+        <item>SM-A50</item>
+        <item>SM-G973</item>
+        <item>SM-G975</item>
+        <item>SM-G977</item>
+        <item>SM-G770</item>
+        <item>SM-N970</item>
+        <item>SM-N971</item>
+        <item>SM-N975</item>
+        <item>SM-N976</item>
+        <item>SM-N770</item>
+        <item>SC-03L</item>
+        <item>SC-04L</item>
+        <item>SC-05L</item>
+        <item>SC-01M</item>
+        <item>SCV41</item>
+        <item>SCV42</item>
+        <item>SCV45</item>
+    </array>
+    <array name="month">
+        <item>01</item>
+        <item>02</item>
+        <item>03</item>
+        <item>04</item>
+        <item>05</item>
+        <item>06</item>
+        <item>07</item>
+        <item>08</item>
+        <item>09</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+    </array>
+    <array name="percent">
+        <item>100%</item>
+        <item>95%</item>
+        <item>90%</item>
+        <item>85%</item>
+        <item>80%</item>
+        <item>75%</item>
+        <item>70%</item>
+        <item>65%</item>
+        <item>60%</item>
+        <item>55%</item>
+        <item>50%</item>
+        <item>45%</item>
+        <item>40%</item>
+        <item>35%</item>
+        <item>30%</item>
+        <item>25%</item>
+        <item>20%</item>
+        <item>15%</item>
+        <item>10%</item>
+        <item>5%</item>
+        <item>0%</item>
+        <item>-5%</item>
+        <item>-10%</item>
+        <item>-15%</item>
+        <item>-20%</item>
+        <item>-25%</item>
+        <item>-30%</item>
+        <item>-35%</item>
+        <item>-40%</item>
+        <item>-45%</item>
+        <item>-50%</item>
+        <item>-55%</item>
+        <item>-60%</item>
+        <item>-65%</item>
+        <item>-70%</item>
+        <item>-75%</item>
+        <item>-80%</item>
+        <item>-85%</item>
+        <item>-90%</item>
+        <item>-95%</item>
+        <item>-100%</item>
+    </array>
+    <array name="remote_app_list">
+        <item>com.anydesk.anydeskandroid</item>
+        <item>com.teamviewer.quicksupport.market</item>
+        <item>com.teamviewer.teamviewer.market.mobile</item>
+        <item>com.teamviewer.host.market</item>
+        <item>de.im.RemoDroid</item>
+        <item>nfo.oneassist</item>
+        <item>com.sand.airmirror</item>
+        <item>com.sand.airdroid</item>
+        <item>com.rsupport.rs.activity.rsupport</item>
+        <item>com.teamviewer.quicksupport.addon.aosp</item>
+        <item>com.teamviewer.quicksupport.addon.lg</item>
+        <item>com.sand.airdroidbizc</item>
+        <item>com.koushikdutta.vysor</item>
+        <item>com.rsupport.mobile.agent</item>
+    </array>
+    <array name="request_wallet_withdraw_evidence_image_guide_tab">
+        <item>본인 지갑</item>
+        <item>타인 지갑</item>
+    </array>
+    <array name="root_check">
+        <item>/system/xbin/su</item>
+        <item>/system/bin/su</item>
+        <item>/system/bin/.user/.su</item>
+        <item>/dev/com.noshufou.android.su</item>
+        <item>/data/data/com.tegrak.lagfix</item>
+        <item>/data/data/eu.chainfire.supersu</item>
+        <item>/system/app/Superuser.apk</item>
+        <item>/data/app/com.tegrak.lagfix.apk</item>
+        <item>/data/app/eu.chainfire.supersu.apk</item>
+        <item>/data/app/com.noshufou.android.su.apk</item>
+        <item>/data/app/com.jrummy.root.browserfree.apk</item>
+    </array>
+    <array name="root_check_m">
+        <item>/su/bin/su</item>
+        <item>/su/xbin/su</item>
+        <item>/su/bin/.user/.su</item>
+    </array>
+    <array name="sorting_investment_list">
+        <item>@string/sorting_have_investment</item>
+        <item>@string/sorting_yield</item>
+        <item>@string/sorting_name</item>
+    </array>
+    <array name="splash_background_colors">
+        <item>@color/splash_background_1</item>
+        <item>@color/splash_background_3</item>
+        <item>@color/splash_background_4</item>
+        <item>@color/splash_background_5</item>
+        <item>@color/splash_background_6</item>
+        <item>@color/splash_background_7</item>
+        <item>@color/splash_background_8</item>
+        <item>@color/splash_background_9</item>
+    </array>
+    <array name="splash_imgages">
+        <item>@drawable/img_splash_1</item>
+        <item>@drawable/img_splash_3</item>
+        <item>@drawable/img_splash_4</item>
+        <item>@drawable/img_splash_5</item>
+        <item>@drawable/img_splash_6</item>
+        <item>@drawable/img_splash_7</item>
+        <item>@drawable/img_splash_8</item>
+        <item>@drawable/img_splash_9</item>
+    </array>
+    <array name="wallet_popup_select_status_list">
+        <item>@string/wallet_popup_select_status_all</item>
+        <item>@string/wallet_popup_select_status_complete</item>
+        <item>@string/wallet_popup_select_status_wait</item>
+        <item>@string/wallet_popup_select_status_cancel</item>
+        <item>@string/wallet_popup_select_status_reject</item>
+    </array>
+    <array name="wallet_popup_select_transaction_list">
+        <item>@string/wallet_popup_select_transaction_all</item>
+        <item>@string/wallet_popup_select_transaction_deposit</item>
+        <item>@string/wallet_popup_select_transaction_withdraw</item>
+    </array>
+    <array name="wallet_withdraw_main_address_tab">
+        <item>@string/wallet_withdraw_main_address_tab_recent</item>
+        <item>@string/wallet_withdraw_main_address_tab_book</item>
+    </array>
+    <array name="week_sun_sat">
+        <item>@string/calendar_week_sunday</item>
+        <item>@string/calendar_week_monday</item>
+        <item>@string/calendar_week_tuesday</item>
+        <item>@string/calendar_week_wednesday</item>
+        <item>@string/calendar_week_thursday</item>
+        <item>@string/calendar_week_friday</item>
+        <item>@string/calendar_week_saturday</item>
+    </array>
+</resources>

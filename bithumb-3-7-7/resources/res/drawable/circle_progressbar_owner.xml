@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape
+            android:shape="ring"
+            android:innerRadiusRatio="2.4"
+            android:useLevel="false"
+            android:type="sweep"
+            android:thickness="10dp">
+            <solid android:color="@color/surface_05"/>
+        </shape>
+    </item>
+    <item>
+        <rotate
+            android:fromDegrees="270"
+            android:toDegrees="270">
+            <shape
+                android:shape="ring"
+                android:innerRadiusRatio="2.4"
+                android:useLevel="true"
+                android:thickness="10dp">
+                <solid android:color="@color/tradeBuy_01"/>
+            </shape>
+        </rotate>
+    </item>
+    <item android:bottom="113.5dp">
+        <shape
+            android:shape="ring"
+            android:innerRadiusRatio="1000"
+            android:useLevel="false"
+            android:thickness="5dp">
+            <solid android:color="@color/tradeBuy_01"/>
+        </shape>
+    </item>
+    <item>
+        <rotate>
+            <inset android:insetBottom="113.5dp">
+                <shape
+                    android:shape="ring"
+                    android:innerRadiusRatio="1000"
+                    android:useLevel="false"
+                    android:thickness="5dp">
+                    <solid android:color="@color/tradeBuy_01"/>
+                </shape>
+            </inset>
+        </rotate>
+    </item>
+</layer-list>

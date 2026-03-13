@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:id="@+id/layout"
+    android:tag="layout/view_sorting_switching_by_wallet_0"
+    android:background="@color/transparent"
+    android:layout_width="wrap_content"
+    android:layout_height="18dp">
+    <TextView
+        android:textSize="11dp"
+        android:textColor="@color/gray_11"
+        android:id="@+id/tv_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/shsn_regular"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/iv_sorting_up"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <ImageView
+        android:id="@+id/iv_sorting_up"
+        android:layout_width="7dp"
+        android:layout_height="4dp"
+        android:layout_marginStart="2dp"
+        app:layout_constraintBottom_toTopOf="@+id/iv_sorting_down"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tv_name"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:srcCompat="@drawable/ic_coin_list_tit_arrow_up_off_v2"/>
+    <ImageView
+        android:id="@+id/iv_sorting_down"
+        android:layout_width="7dp"
+        android:layout_height="4dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginStart="2dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tv_name"
+        app:layout_constraintTop_toBottomOf="@+id/iv_sorting_up"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:srcCompat="@drawable/ic_coin_list_tit_arrow_down_off_v2"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

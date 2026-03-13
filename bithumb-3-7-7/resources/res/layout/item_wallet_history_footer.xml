@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/cl_history_last_item"
+    android:tag="layout/item_wallet_history_footer_0"
+    android:paddingTop="40dp"
+    android:paddingBottom="41dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="14dp"
+        android:textColor="@color/gray_06"
+        android:id="@+id/tv_history_last_item_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/wallet_history_more_guide_1"
+        android:fontFamily="@font/shsn_regular"/>
+    <TextView
+        android:textSize="14dp"
+        android:textColor="@color/gray_04"
+        android:id="@+id/tv_history_last_item_mid"
+        android:tag="binding_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/wallet_history_more_guide_2"
+        android:fontFamily="@font/shsn_regular"
+        android:layout_marginStart="3dp"/>
+    <TextView
+        android:textSize="14dp"
+        android:textColor="@color/gray_06"
+        android:id="@+id/tv_history_last_item_right"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/wallet_history_more_guide_3"
+        android:fontFamily="@font/shsn_regular"/>
+</LinearLayout>

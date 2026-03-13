@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/item_edit_smart_view_contents_0"
+    android:background="@color/gray_1"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:stateListAnimator="@anim/state_list_anim_elevation">
+    <CheckBox
+        android:textSize="16dp"
+        android:textColor="@color/gray_01"
+        android:id="@+id/cb_contents_title"
+        android:tag="binding_1"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:checked="true"
+        android:button="@drawable/_checkbox_smart_view_contents_edit_selector"
+        android:drawableLeft="@color/gray_1"
+        android:drawablePadding="10dp"
+        android:fontFamily="@font/shsn_regular"
+        android:layout_marginStart="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"/>
+    <ImageView
+        android:id="@+id/ivMoveHandle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_edit_smart_view_contents"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

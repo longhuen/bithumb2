@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cv_easy_deposit"
+    android:tag="layout/view_staking_floating_action_button_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="@color/dim_primary"
+    app:cardCornerRadius="26dp"
+    app:cardElevation="0dp"
+    app:cardPreventCornerOverlap="false"
+    app:cardUseCompatPadding="true"
+    app:contentPadding="0dp">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@+id/ll_easy_deposit"
+        android:padding="8dp"
+        android:layout_width="135dp"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/iv_icon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            app:srcCompat="@drawable/icon_staking"/>
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="4dp"
+            android:paddingEnd="2dp">
+            <TextView
+                android:textSize="13dp"
+                android:textColor="@color/dim_onSolid"
+                android:ellipsize="none"
+                android:layout_gravity="center_vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/staking_floating_title"
+                android:singleLine="true"
+                android:fontFamily="@font/shsn_semibold"/>
+        </FrameLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

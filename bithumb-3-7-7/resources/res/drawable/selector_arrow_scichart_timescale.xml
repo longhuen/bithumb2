@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_selected="true"
+        android:drawable="@drawable/ic_v1_common_arrow_down_gray2_16_1"/>
+    <item android:drawable="@drawable/ic_v1_common_arrow_down_gray6_16_1"/>
+</selector>

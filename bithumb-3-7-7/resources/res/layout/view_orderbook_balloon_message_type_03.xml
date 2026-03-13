@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:tag="layout/view_orderbook_balloon_message_type_03_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/ic_message_top_edge_radius_1_dim_primay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_balloon_message_type_dim_primary"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="45dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="12dp">
+        <TextView
+            android:textSize="14dp"
+            android:textColor="@color/dim_onSolid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/orderbook_market_speech_bubble"
+            android:lineSpacingExtra="4dp"
+            android:fontFamily="@font/shsn_medium"/>
+        <FrameLayout
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginStart="8dp">
+            <ImageButton
+                android:layout_gravity="center"
+                android:tag="binding_1"
+                android:background="@drawable/ic_common_close_white_20"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:backgroundTint="@color/gray_onSolid_01"/>
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

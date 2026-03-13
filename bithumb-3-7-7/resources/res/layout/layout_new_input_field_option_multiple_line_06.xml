@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:tag="layout/layout_new_input_field_option_multiple_line_06_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:gravity="center_vertical"
+        android:id="@+id/tv_label1"
+        android:text="레이블"
+        android:drawableRight="@drawable/icon_modal_g7_16"
+        android:drawablePadding="4dp"
+        style="@style/TextViewLabelInputStyle"/>
+    <include
+        android:id="@+id/layout_new_input_01"
+        layout="@layout/layout_new_input_line_qr_view"/>
+    <include
+        android:id="@+id/layout_new_input_02"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        layout="@layout/layout_new_input_line_view"/>
+    <include
+        android:id="@+id/layout_valdation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        layout="@layout/layout_new_input_validation_view"/>
+</LinearLayout>

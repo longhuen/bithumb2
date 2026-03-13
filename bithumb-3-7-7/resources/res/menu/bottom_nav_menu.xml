@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/ic_bottom_navi_icon_01_off"
+        android:id="@+id/nav_main"
+        android:title="@string/nav_exchange"/>
+    <item
+        android:icon="@drawable/ic_bottom_navi_icon_02_off"
+        android:id="@+id/nav_goods"
+        android:title="@string/nav_goods"/>
+    <item
+        android:icon="@drawable/ic_bottom_navi_icon_03_off"
+        android:id="@+id/nav_my_asset"
+        android:title="@string/nav_my_assets"/>
+    <item
+        android:icon="@drawable/ic_bottom_navi_icon_04_off"
+        android:enabled="true"
+        android:id="@+id/nav_wallet"
+        android:title="@string/nav_transaction"/>
+    <item
+        android:icon="@drawable/ic_bottom_navi_icon_05_off"
+        android:id="@+id/nav_more"
+        android:title="@string/nav_more"/>
+</menu>

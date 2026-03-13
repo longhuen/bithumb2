@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="tablet_left_area_width">320dp</dimen>
+    <dimen name="tablet_wallet_newly_listed_item_coin_name_max_width">197dp</dimen>
+</resources>

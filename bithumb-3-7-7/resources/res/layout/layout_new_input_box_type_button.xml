@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:tag="layout/layout_new_input_box_type_button_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/btn_test_01"
+        style="@style/LinearLayoutBoxTypeButtonStyle">
+        <TextView
+            android:id="@+id/btn_text"
+            android:text="가변넓이버튼"
+            style="@style/ButtonDefaultInputStyle"/>
+        <TextView
+            android:id="@+id/btn_sub_text"
+            android:text="가변넓이버튼"
+            style="@style/ButtonSubTextDefaultInputStyle"/>
+    </LinearLayout>
+</RelativeLayout>

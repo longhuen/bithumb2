@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cl_home_surging_coin_captured_time"
+    android:tag="layout/item_home_surging_coin_captured_time_0"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:paddingEnd="16dp">
+    <TextView
+        android:textSize="12dp"
+        android:textColor="@color/gray_06"
+        android:gravity="center"
+        android:id="@+id/tv_surging_coin_captured_time"
+        android:tag="binding_1"
+        android:layout_width="wrap_content"
+        android:layout_height="20dp"
+        android:includeFontPadding="false"
+        android:fontFamily="@font/shsn_regular"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

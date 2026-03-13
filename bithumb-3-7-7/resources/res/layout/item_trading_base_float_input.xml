@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/item_trading_base_float_input_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp">
+    <TextView
+        android:textSize="14dp"
+        android:textColor="@color/scichart_gray_01"
+        android:id="@+id/tv_caption"
+        android:tag="binding_1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:button="@drawable/checkbox_type_chart_setting_selector"
+        android:drawablePadding="8dp"
+        android:fontFamily="@font/shsn_regular"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/ed_period"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <com.bithumb.bithumbchart.dialog.setting.base.PeriodFloatInputEdit
+        android:textSize="16dp"
+        android:textColor="@color/selector_bt_chart_setting_input_text_color"
+        android:gravity="center"
+        android:id="@+id/ed_period"
+        android:tag="binding_2"
+        android:background="@drawable/selector_chart_setting_input_box"
+        android:layout_width="72dp"
+        android:layout_height="40dp"
+        android:ems="3"
+        android:maxLength="5"
+        android:inputType="numberDecimal"
+        android:textCursorDrawable="@drawable/bg_edit_cursor"
+        android:fontFamily="@font/shsn_regular"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_goneMarginEnd="0dp"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

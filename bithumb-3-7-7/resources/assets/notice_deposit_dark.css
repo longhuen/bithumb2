@@ -1,0 +1,129 @@
+a,abbr,acronym,address,applet,article,aside,audio,b,big,blockquote,button,canvas,caption,center,cite,code,dd,del,details,dfn,dl,dt,em,embed,fieldset,figcaption,figure,footer,form,h1,h2,h3,h4,h5,h6,header,hgroup,i,iframe,img,input,ins,kbd,label,legend,li,mark,menu,nav,object,ol,output,p,pre,q,ruby,s,samp,section,select,small,span,strike,strong,sub,summary,sup,table,tbody,td,tfoot,th,thead,time,tr,tt,u,ul,var,video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: inherit;
+  font-family: "shsn_regular";
+  vertical-align: top;
+  box-sizing: border-box;
+  font-weight: 400;
+  background-color: initial;
+  font-style: normal
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: inherit;
+  font-family: "shsn_regular";
+  vertical-align: top;
+  box-sizing: border-box;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #17171C;
+}
+
+article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section {
+  display: block
+}
+
+body {
+  line-height: 1;
+  font-size: 14px;
+  font-weight: 400
+}
+
+ol, ul {
+  list-style: none
+}
+
+a {
+  text-decoration: none;
+  color: inherit
+}
+
+blockquote,q {
+  quotes: none
+}
+
+blockquote:after,blockquote:before,q:after,q:before {
+  content: ""
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0
+}
+
+img,table,tbody,td,tfoot,th,thead,tr {
+  vertical-align: middle
+}
+
+input {
+  font-family: inherit
+}
+
+button {
+  color: #1c2028
+}
+
+html {
+  -webkit-text-size-adjust: none
+}
+
+body {
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  position: relative
+}
+
+button {
+  cursor: pointer
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+  outline: none
+}
+
+ul > li {
+  position: relative;
+  padding-left: 11px;
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 400;
+  word-break: keep-all;
+  color: #727277;
+}
+
+ul > li::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 2px;
+  width: 2px;
+  height: 2px;
+  border-radius: 2px;
+  background-color: #727277;
+}
+
+ul > li + li {
+  margin-top: 8px;
+}
+
+ul > li strong {
+  word-break: keep-all;
+  font-weight: 500;
+  color: #7d7d82;
+}
+
+ul > li a {
+  display: inline-block;
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 500;
+  word-break: keep-all;
+  text-decoration: underline;
+  color: #38a4b2;
+}

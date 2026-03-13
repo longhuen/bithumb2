@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:tag="layout/tablet_fragment_wallet_0"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <fragment
+        android:name="com.btckorea.bithumb.native_.presentation.wallet.WalletMainFragment"
+        android:id="@+id/wallet"
+        android:layout_width="@dimen/tablet_left_area_width"
+        android:layout_height="match_parent"/>
+    <View
+        android:background="@color/line_03"
+        android:layout_width="1dp"
+        android:layout_height="match_parent"/>
+    <fragment
+        android:name="com.btckorea.bithumb.tablet.presentation.wallet.TabletWalletRightFragment"
+        android:id="@+id/wallet_right"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"/>
+</LinearLayout>

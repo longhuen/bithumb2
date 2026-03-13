@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/layout_aml_income_range_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_title"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <CheckBox
+            android:textSize="16dp"
+            android:textColor="@color/gray_04"
+            android:gravity="start|center_vertical"
+            android:id="@+id/cb_title"
+            android:tag="binding_1"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:button="@drawable/selector_check_aml"
+            android:fontFamily="@font/shsn_regular"
+            android:paddingStart="12dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout
+        android:id="@+id/cl_body"
+        android:paddingBottom="12dp"
+        android:visibility="gone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingStart="36dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cl_title">
+        <com.btckorea.bithumb.native_.presentation.wallet.views.CommonSelectInputView
+            android:id="@+id/cv_select"
+            android:tag="binding_2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:textHint="@string/aml_code_800_income_range_hint"
+            app:textHintColor="@color/gray_06"/>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

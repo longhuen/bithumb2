@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/ll_balloon"
+    android:tag="layout/view_smart_view_balloon_message_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/iv_arrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@null"
+        app:srcCompat="@drawable/ic_img_message_top_edge_01"/>
+    <TextView
+        android:textSize="11dp"
+        android:textColor="@color/keycolor_onSolid"
+        android:gravity="center"
+        android:id="@+id/tv_message"
+        android:background="@drawable/bg_balloon_message"
+        android:paddingLeft="6dp"
+        android:paddingTop="5dp"
+        android:paddingRight="6dp"
+        android:paddingBottom="4dp"
+        android:layout_width="wrap_content"
+        android:layout_height="26dp"
+        android:text="@string/smart_view_tab_tooltip"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="3dp"
+        android:fontFamily="@font/shsn_medium"/>
+</LinearLayout>

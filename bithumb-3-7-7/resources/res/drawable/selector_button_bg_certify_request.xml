@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_enabled="false"
+        android:drawable="@drawable/disabled_surface_01_stroke_1_line_02_btn_radius_4"/>
+    <item
+        android:state_pressed="true"
+        android:drawable="@drawable/enabled_surface_01_stroke_1_line_03_btn_radius_4"/>
+    <item android:drawable="@drawable/disabled_surface_01_stroke_1_line_02_btn_radius_4"/>
+</selector>

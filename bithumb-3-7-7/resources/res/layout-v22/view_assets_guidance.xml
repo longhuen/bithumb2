@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layout_text"
+    android:tag="layout/view_assets_guidance_0"
+    android:layout_width="match_parent"
+    android:layout_height="53dp"
+    android:paddingStart="12dp">
+    <TextView
+        android:textSize="12dp"
+        android:textColor="@color/gray_10_2"
+        android:gravity="end|center_vertical"
+        android:id="@+id/tv_assets_guidance"
+        android:visibility="visible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:text="@string/main_assets_guidance_contents"
+        android:fontFamily="@font/shsn_regular"
+        android:layout_marginEnd="4dp"
+        android:layout_marginVertical="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/iv_info"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <ImageView
+        android:id="@+id/iv_info"
+        android:tag="binding_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintBottom_toBottomOf="@+id/tv_assets_guidance"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tv_assets_guidance"
+        app:srcCompat="@drawable/ic_question_stroke"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

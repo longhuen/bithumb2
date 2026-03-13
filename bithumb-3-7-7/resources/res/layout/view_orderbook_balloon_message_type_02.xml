@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:tag="layout/view_orderbook_balloon_message_type_02_0"
+    android:visibility="invisible"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_balloon_message"
+        android:layout_width="wrap_content"
+        android:layout_height="26dp"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp">
+        <TextView
+            android:textSize="11dp"
+            android:textColor="@color/gray_1_7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/easy_deposit_speech_bubble"
+            android:fontFamily="@font/shsn_medium"/>
+    </LinearLayout>
+    <ImageView
+        android:layout_gravity="end"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="9dp"
+        app:srcCompat="@drawable/ic_img_message_bottom_edge_02"/>
+</LinearLayout>

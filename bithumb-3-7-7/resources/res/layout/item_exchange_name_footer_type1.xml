@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:tag="layout/item_exchange_name_footer_type1_0"
+    android:paddingBottom="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp">
+    <TextView
+        android:textSize="13dp"
+        android:textColor="@color/gray_02"
+        android:gravity="center_vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="21dp"
+        android:text="@string/request_wallet_deposit_withdraw_notice"
+        android:fontFamily="@font/shsn_medium"/>
+    <com.btckorea.bithumb.native_.presentation.wallet.views.CommonNoticeTextView
+        android:textSize="13dp"
+        android:textColor="@color/gray_05"
+        android:tag="binding_1"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginTop="4dp"
+        android:fontFamily="@font/shsn_regular"
+        app:head_text="@string/wallet_common_bullet"/>
+    <com.btckorea.bithumb.native_.presentation.wallet.views.CommonNoticeTextView
+        android:textSize="13dp"
+        android:textColor="@color/gray_05"
+        android:tag="binding_2"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginTop="4dp"
+        android:fontFamily="@font/shsn_regular"
+        app:head_text="@string/wallet_common_bullet"/>
+</LinearLayout>

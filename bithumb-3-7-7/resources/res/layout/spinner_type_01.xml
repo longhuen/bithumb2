@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:tag="layout/spinner_type_01_0"
+    android:background="@drawable/bg_spinner_type_01"
+    android:layout_width="wrap_content"
+    android:layout_height="27dp"
+    android:paddingStart="11dp"
+    android:paddingEnd="0dp">
+    <TextView
+        android:textSize="13dp"
+        android:textColor="@color/gray_13"
+        android:id="@+id/tv_item"
+        android:tag="binding_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/shsn_regular"/>
+    <ImageView
+        android:id="@+id/iv_dropdown"
+        android:background="@drawable/ic_drop_down_type_01"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+</androidx.appcompat.widget.LinearLayoutCompat>

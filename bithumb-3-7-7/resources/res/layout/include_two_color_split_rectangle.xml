@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/common_layout"
+    android:layout_width="28dp"
+    android:layout_height="28dp">
+    <View
+        android:id="@+id/v_left"
+        android:background="@drawable/_bg_chart_color_item_left_inner"
+        android:layout_width="14.1dp"
+        android:layout_height="28dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <com.bithumb.bithumbchart.dialog.setting.ichimoku.customview.TransparentOverlayImageView
+        android:id="@+id/v_right"
+        android:layout_width="14dp"
+        android:layout_height="28dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

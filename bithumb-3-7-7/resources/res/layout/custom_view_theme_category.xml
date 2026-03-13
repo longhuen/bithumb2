@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/custom_view_theme_category_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvThemeCategory"
+        android:tag="binding_1"
+        android:fadingEdgeLength="20dp"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:hapticFeedbackEnabled="true"
+        android:requiresFadingEdge="horizontal"
+        app:layout_constraintEnd_toStartOf="@+id/btnFullSelect"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <ImageView
+        android:id="@+id/btnFullSelect"
+        android:tag="binding_2"
+        android:background="@drawable/ripple_circle"
+        android:padding="5dp"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_marginEnd="7dp"
+        app:layout_constraintBottom_toBottomOf="@+id/rvThemeCategory"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/rvThemeCategory"
+        app:srcCompat="@drawable/selector_arrow"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

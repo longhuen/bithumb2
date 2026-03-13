@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cl_last_candle_close_price"
+    android:tag="layout/view_scichart_current_price_annotation_0"
+    android:background="@drawable/bg_scichart_axis_marker"
+    android:paddingTop="@dimen/scichart_yaxis_marker_margin_vertical"
+    android:paddingBottom="@dimen/scichart_yaxis_marker_margin_vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/scichart_yaxis_marker_margin_start"
+    android:paddingEnd="@dimen/scichart_yaxis_marker_margin_end">
+    <TextView
+        android:textSize="@dimen/scichart_tick_text_size"
+        android:textColor="#ffffff"
+        android:gravity="center_vertical"
+        android:id="@+id/tv_value"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/scichart_tick_text_height"
+        android:text="1,000,000"
+        android:maxLines="1"
+        android:fontFamily="@font/shsn_regular"
+        app:layout_constraintBottom_toTopOf="@+id/tv_countdown"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:textSize="@dimen/scichart_tick_text_size"
+        android:textColor="@color/scichart_keycolor_onSolid"
+        android:id="@+id/tv_countdown"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/scichart_tick_text_height"
+        android:layout_marginTop="-2dp"
+        android:text="00:00"
+        android:fontFamily="@font/shsn_regular"
+        app:layout_constraintBottom_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_value"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

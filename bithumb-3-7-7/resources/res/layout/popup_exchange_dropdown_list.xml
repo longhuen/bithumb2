@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/main"
+    android:tag="layout/popup_exchange_dropdown_list_0"
+    android:background="@drawable/bg_exchange_price_ratio_overlayer"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ListView
+        android:scrollbarThumbVertical="@drawable/exchange_scrollbar"
+        android:id="@+id/lv_ratio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="1dp"
+        android:divider="@null"
+        android:overScrollMode="never"/>
+</LinearLayout>

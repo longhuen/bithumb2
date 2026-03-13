@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/selected"
+    android:oneshot="false">
+    <item
+        android:duration="500"
+        android:drawable="@drawable/op_ing_00"/>
+    <item
+        android:duration="500"
+        android:drawable="@drawable/op_ing_01"/>
+    <item
+        android:duration="500"
+        android:drawable="@drawable/op_ing_02"/>
+    <item
+        android:duration="500"
+        android:drawable="@drawable/op_ing_03"/>
+    <item
+        android:duration="500"
+        android:drawable="@drawable/op_ing_04"/>
+</animation-list>

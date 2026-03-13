@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="cancel_margin_left">4dp</dimen>
+    <dimen name="clearall_margin_right">8dp</dimen>
+    <dimen name="done_margin_left">4dp</dimen>
+    <dimen name="done_margin_top">5dp</dimen>
+    <dimen name="edit_height">100dp</dimen>
+    <dimen name="edit_margin_left">30dp</dimen>
+    <dimen name="edit_margin_right">30dp</dimen>
+    <dimen name="edit_margin_top">28dp</dimen>
+    <dimen name="entry_font_size">14sp</dimen>
+    <dimen name="entry_height">37dp</dimen>
+    <dimen name="keyscroll_margin_right">44dp</dimen>
+    <dimen name="label_font_size">16sp</dimen>
+    <dimen name="label_height">46dp</dimen>
+    <dimen name="label_margin_left">36dp</dimen>
+    <dimen name="label_margin_top">5dp</dimen>
+    <dimen name="popover_number_default">100px</dimen>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_main">
+    <fragment
+        android:label="@string/nav_exchange"
+        android:name="com.btckorea.bithumb.native_.presentation.home.HomeContainerFragment"
+        android:id="@+id/nav_main">
+        <action
+            android:id="@+id/action_nav_main_to_myAssetFragment"
+            app:destination="@+id/nav_my_asset"/>
+    </fragment>
+    <fragment
+        android:label="@string/nav_goods"
+        android:name="com.btckorea.bithumb.native_.presentation.goods.GoodsFragment"
+        android:id="@+id/nav_goods"/>
+    <fragment
+        android:label="@string/nav_my_assets"
+        android:name="com.btckorea.bithumb.native_.presentation.myassets.MyAssetsFragment"
+        android:id="@+id/nav_my_asset"/>
+    <fragment
+        android:label="@string/nav_transaction"
+        android:name="com.btckorea.bithumb.native_.presentation.wallet.WalletMainFragment"
+        android:id="@+id/nav_wallet"/>
+    <fragment
+        android:label="@string/nav_more"
+        android:name="com.btckorea.bithumb.native_.presentation.more.MoreFragment"
+        android:id="@+id/nav_more"/>
+</navigation>

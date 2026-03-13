@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_focused="true"
+        android:drawable="@drawable/bg_2_line_06_surface_01_8"/>
+    <item android:drawable="@drawable/bg_1_line_03_surface_01_8"/>
+</selector>

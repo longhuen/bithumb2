@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/layout_new_input_box_view_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="4dp">
+    <RelativeLayout
+        android:id="@+id/rootLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/RelativeLayoutBoxInputStyle">
+        <com.btckorea.bithumb.native_.presentation.custom.EdgeHorizontalScrollView
+            android:id="@+id/hsv_input_percent"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_toLeftOf="@+id/iv_cancel"
+            android:layout_alignParentLeft="true"
+            android:layout_marginEnd="4dp"
+            style="@style/EdgeHorizontalScrollViewLineInputScrollStyle">
+            <EditText
+                android:id="@+id/input_view"
+                android:layout_width="wrap_content"
+                android:hint="플레이스홀더"
+                style="@style/EditTextBoxInputStyle"/>
+        </com.btckorea.bithumb.native_.presentation.custom.EdgeHorizontalScrollView>
+        <ImageView
+            android:id="@+id/iv_cancel"
+            android:visibility="gone"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            style="@style/ImageViewDefaultClearButtonIconInputStyle"/>
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,13 @@
+package androidx.databinding;
+
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Target;
+
+/* JADX INFO: renamed from: androidx.databinding.d, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: classes.dex */
+@Target({ElementType.METHOD})
+public @interface InterfaceC1872d {
+    boolean requireAll() default true;
+
+    String[] value();
+}

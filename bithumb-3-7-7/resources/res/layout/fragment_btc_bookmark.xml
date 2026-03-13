@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/fragment_btc_bookmark_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="16dp"
+        android:textColor="@color/gray_11"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/tv_empty_contents"
+        android:tag="binding_1"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="56dp"
+        android:text="@string/main_search_empty"
+        android:lineSpacingExtra="12dp"
+        android:fontFamily="@font/shsn_regular"/>
+    <com.btckorea.bithumb.native_.presentation.custom.recyclerview.FadingEdgeRecyclerView
+        android:id="@+id/rv_list"
+        android:tag="binding_2"
+        android:fadingEdge="horizontal"
+        android:fadingEdgeLength="24dp"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:requiresFadingEdge="vertical"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
+</FrameLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="5dp"
+    android:width="10dp"
+    android:viewportWidth="10"
+    android:viewportHeight="5">
+    <group>
+        <clip-path android:pathData="M0,0h10v5h-10z"/>
+        <path
+            android:fillColor="@color/surface_card"
+            android:pathData="M10,0L0,0L5,5L10,0Z"/>
+        <path
+            android:fillColor="@color/transparent"
+            android:pathData="M5,4.293L8.793,0.5L1.207,0.5L5,4.293Z"
+            android:strokeColor="@color/gray_14"
+            android:strokeWidth="1"
+            android:strokeAlpha="0.1"/>
+        <path
+            android:fillColor="@color/surface_card"
+            android:pathData="M8.6,0L1.4,0L5,3.6L8.6,0Z"/>
+    </group>
+</vector>

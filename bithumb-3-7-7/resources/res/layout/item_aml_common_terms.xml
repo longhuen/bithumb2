@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/item_aml_common_terms_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="44dp">
+    <CheckBox
+        android:textSize="14dp"
+        android:textColor="@color/gray_04"
+        android:gravity="start|center_vertical"
+        android:id="@+id/cb_term_agree"
+        android:tag="binding_1"
+        android:background="@android:color/transparent"
+        android:paddingTop="2dp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="3dp"
+        android:button="@drawable/selector_check_aml"
+        android:includeFontPadding="false"
+        android:fontFamily="@font/shsn_regular"
+        android:paddingStart="12dp"
+        android:paddingEnd="0dp"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/fl_term"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <FrameLayout
+        android:id="@+id/fl_term"
+        android:tag="binding_2"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/cb_term_agree"
+        app:layout_constraintTop_toTopOf="@+id/cb_term_agree">
+        <ImageView
+            android:layout_gravity="center"
+            android:tag="binding_3"
+            android:background="@drawable/v1_common_arrow_right_gray6_20"
+            android:padding="8dp"
+            android:layout_width="20dp"
+            android:layout_height="20dp"/>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

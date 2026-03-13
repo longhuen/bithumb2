@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="date_transaction_width">38dp</dimen>
+    <dimen name="dialog_auto_split_order_coach_mark_margin_start_lower">303dp</dimen>
+    <dimen name="dialog_auto_split_order_coach_mark_margin_start_upper">208dp</dimen>
+    <dimen name="dialog_my_assets_contents_width">390dp</dimen>
+    <dimen name="dialog_order_ask_width">300dp</dimen>
+    <dimen name="md_dialog_max_width">496dp</dimen>
+    <dimen name="quantity_total_price_ratio_width">90dp</dimen>
+</resources>

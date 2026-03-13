@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="7dp"
+    android:width="9dp"
+    android:viewportWidth="9"
+    android:viewportHeight="7">
+    <path
+        android:fillColor="@color/tradeBuy_01"
+        android:pathData="M4.0794,0.6543C4.2762,0.3481 4.7238,0.3481 4.9206,0.6543L8.5048,6.2296C8.7187,6.5624 8.4797,7 8.0842,7H0.9158C0.5203,7 0.2813,6.5624 0.4952,6.2296L4.0794,0.6543Z"
+        android:fillType="evenOdd"/>
+</vector>

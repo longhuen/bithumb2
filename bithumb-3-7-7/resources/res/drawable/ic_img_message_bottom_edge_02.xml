@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="4dp"
+    android:width="8dp"
+    android:viewportWidth="8"
+    android:viewportHeight="4">
+    <group>
+        <clip-path android:pathData="M0,0h8v4H0z"/>
+        <path
+            android:fillColor="@drawable/_ic_img_message_bottom_edge_02__0_res_0x7f080007"
+            android:pathData="M-22,-26a4,4 0,0 0,-4 4v18a4,4 0,0 0,4 4H0l4,4 4,-4h87a4,4 0,0 0,4 -4v-18a4,4 0,0 0,-4 -4H-22z"
+            android:fillType="evenOdd"/>
+    </group>
+</vector>

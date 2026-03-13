@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_selected="false"
+        android:drawable="@drawable/bg_button_surface_02_radius_2_stroke_line_fill_03"/>
+    <item
+        android:state_selected="true"
+        android:drawable="@drawable/bg_button_surface_01_radius_2_stroke_line_fill_05"/>
+</selector>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppThemeNative" parent="@style/AppThemeBase">
+        <item name="android:statusBarColor">@color/gray_1</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="AppThemeNativeNewStyle" parent="@style/AppThemeBase">
+        <item name="android:statusBarColor">@color/gray_1</item>
+        <item name="android:navigationBarColor">@color/gray_1</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="NightThemeBase" parent="@style/AppThemeBase">
+        <item name="android:statusBarColor">@color/gray_1</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.FloatBottomDialogNewStyleBase" parent="@style/Theme.Design.BottomSheetDialog">
+        <item name="android:backgroundDimAmount">0.7</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowAnimationStyle">@style/FloatBottomDialogAnimation</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowSoftInputMode">0x10</item>
+        <item name="bottomSheetStyle">@style/Theme.FloatBottomSheetNewStyleModal</item>
+    </style>
+</resources>
